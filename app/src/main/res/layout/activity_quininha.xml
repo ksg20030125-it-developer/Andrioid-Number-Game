@@ -1,0 +1,1692 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.QuininhaActivity">
+
+    <TextView
+        android:id="@+id/tvContadorJogos"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="@dimen/text_size_h6"
+        android:textColor="@color/colorPrimary"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:text="00"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_right"
+        app:layout_constraintStart_toStartOf="@+id/guideline_bottom"
+        app:layout_constraintTop_toTopOf="@+id/guideline_bottom_2" />
+
+    <ImageView
+        android:id="@+id/botaoCarrinho"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_bottom"
+        app:layout_constraintStart_toStartOf="@+id/guideline_middle"
+        app:layout_constraintTop_toTopOf="@+id/guideline_bottom_2"
+        app:srcCompat="@drawable/ic_shopping_cart" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="8dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_right"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="8dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_top_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_top_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.30" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_bottom_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.31" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_bottom_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.87" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_middle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.64" />
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.85" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/box_white_right"
+        app:layout_constraintBottom_toTopOf="@+id/guideline_top_2"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_right"
+        app:layout_constraintStart_toStartOf="@+id/guideline_left"
+        app:layout_constraintTop_toTopOf="@+id/guideline_top_1">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="8dp"
+            android:onClick="supresinha"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_right"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_middle_right"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_middle"
+            app:srcCompat="@drawable/ic_random_number" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_left1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent=".01" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent=".11" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_end="16dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_middle_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent=".8" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_middle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent=".5" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="16dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="16dp" />
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            android:weightSum="3"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_middle_right"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_left"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top">
+
+
+            <Spinner
+                android:id="@+id/spinner_concurso"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+            <Spinner
+                android:id="@+id/spinner_cotacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+            <Spinner
+                android:id="@+id/spinner_teimosinha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvContador"
+            style="bold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="0dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="[ 00 ]"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/text_size_h6"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_middle"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_right"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_middle_right"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            android:weightSum="3"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_left"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_left1"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top">
+
+
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_calendar" />
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_cash" />
+
+            <ImageView
+                android:id="@+id/imageView5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_repeat" />
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/box_white_right"
+        app:layout_constraintBottom_toTopOf="@+id/guideline_bottom_2"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_right"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/guideline_left"
+        app:layout_constraintTop_toTopOf="@+id/guideline_bottom_1"
+        app:layout_constraintVertical_bias="0.0">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="8dp"
+            android:orientation="vertical"
+            android:weightSum="12">
+
+            <!--1 a 5 -->
+            <LinearLayout
+                android:id="@+id/ln_quininha_1_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn01"
+                    android:textOn="@string/btn01"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn02"
+                    android:textOn="@string/btn02"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn03"
+                    android:textOn="@string/btn03"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha4"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn04"
+                    android:textOn="@string/btn04"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha5"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn05"
+                    android:textOn="@string/btn05"
+                    android:textSize="@dimen/text_size_h5" />
+
+            </LinearLayout>
+            <!--6 a 10 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha6"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn06"
+                    android:textOn="@string/btn06"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha7"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn07"
+                    android:textOn="@string/btn07"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha8"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn08"
+                    android:textOn="@string/btn08"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha9"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn09"
+                    android:textOn="@string/btn09"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha10"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn10"
+                    android:textOn="@string/btn10"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--11 a 15 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha11"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn11"
+                    android:textOn="@string/btn11"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha12"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn12"
+                    android:textOn="@string/btn12"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha13"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn13"
+                    android:textOn="@string/btn13"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha14"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn14"
+                    android:textOn="@string/btn14"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha15"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn15"
+                    android:textOn="@string/btn15"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--16 a 20 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha16"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn16"
+                    android:textOn="@string/btn16"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha17"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn17"
+                    android:textOn="@string/btn17"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha18"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn18"
+                    android:textOn="@string/btn18"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha19"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn19"
+                    android:textOn="@string/btn19"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha20"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn20"
+                    android:textOn="@string/btn20"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--21 a 15 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha21"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn21"
+                    android:textOn="@string/btn21"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha22"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn22"
+                    android:textOn="@string/btn22"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha23"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn23"
+                    android:textOn="@string/btn23"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha24"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn24"
+                    android:textOn="@string/btn24"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha25"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn25"
+                    android:textOn="@string/btn25"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--26 a 30 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha26"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn26"
+                    android:textOn="@string/btn26"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha27"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn27"
+                    android:textOn="@string/btn27"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha28"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn28"
+                    android:textOn="@string/btn28"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha29"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn29"
+                    android:textOn="@string/btn29"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha30"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn30"
+                    android:textOn="@string/btn30"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--31 a 35 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha31"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn31"
+                    android:textOn="@string/btn31"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha32"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn32"
+                    android:textOn="@string/btn32"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha33"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn33"
+                    android:textOn="@string/btn33"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha34"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn34"
+                    android:textOn="@string/btn34"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha35"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn35"
+                    android:textOn="@string/btn35"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--36 a 40 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha36"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn36"
+                    android:textOn="@string/btn36"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha37"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn37"
+                    android:textOn="@string/btn37"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha38"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn38"
+                    android:textOn="@string/btn38"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha39"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn39"
+                    android:textOn="@string/btn39"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha40"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn40"
+                    android:textOn="@string/btn40"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <!--41 a 45 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha41"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn41"
+                    android:textOn="@string/btn41"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha42"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn42"
+                    android:textOn="@string/btn42"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha43"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn43"
+                    android:textOn="@string/btn43"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha44"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn44"
+                    android:textOn="@string/btn44"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha45"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn45"
+                    android:textOn="@string/btn45"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--46 a 50 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha46"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn46"
+                    android:textOn="@string/btn46"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha47"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn47"
+                    android:textOn="@string/btn47"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha48"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn48"
+                    android:textOn="@string/btn48"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha49"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn49"
+                    android:textOn="@string/btn49"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha50"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn50"
+                    android:textOn="@string/btn50"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--51 a 55 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha51"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn51"
+                    android:textOn="@string/btn51"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha52"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn52"
+                    android:textOn="@string/btn52"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha53"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn53"
+                    android:textOn="@string/btn53"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha54"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn54"
+                    android:textOn="@string/btn54"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha55"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn55"
+                    android:textOn="@string/btn55"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--56 a 60 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha56"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn56"
+                    android:textOn="@string/btn56"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha57"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn57"
+                    android:textOn="@string/btn57"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha58"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn58"
+                    android:textOn="@string/btn58"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha59"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn59"
+                    android:textOn="@string/btn59"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha60"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn60"
+                    android:textOn="@string/btn60"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha61"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn61"
+                    android:textOn="@string/btn61"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha62"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn62"
+                    android:textOn="@string/btn62"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha63"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn63"
+                    android:textOn="@string/btn63"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha64"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn64"
+                    android:textOn="@string/btn64"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha65"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn65"
+                    android:textOn="@string/btn65"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha66"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn66"
+                    android:textOn="@string/btn66"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha67"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn67"
+                    android:textOn="@string/btn67"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha68"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn68"
+                    android:textOn="@string/btn68"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha69"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn69"
+                    android:textOn="@string/btn69"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha70"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn70"
+                    android:textOn="@string/btn70"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha71"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn71"
+                    android:textOn="@string/btn71"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha72"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn72"
+                    android:textOn="@string/btn72"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha73"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn73"
+                    android:textOn="@string/btn73"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha74"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn74"
+                    android:textOn="@string/btn74"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha75"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn75"
+                    android:textOn="@string/btn75"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha76"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn76"
+                    android:textOn="@string/btn76"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha77"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn77"
+                    android:textOn="@string/btn77"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha78"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn78"
+                    android:textOn="@string/btn78"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha79"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn79"
+                    android:textOn="@string/btn79"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_quininha80"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_quininha"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn80"
+                    android:textOn="@string/btn80"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="32dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_action"
+        android:drawableLeft="@drawable/ic_add"
+        android:onClick="criarJogo"
+        android:paddingLeft="10dp"
+        android:src="@drawable/ic_add"
+        android:text="Adicionar"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_middle"
+        app:layout_constraintStart_toStartOf="@+id/guideline_left"
+        app:layout_constraintTop_toTopOf="@+id/guideline_bottom_2" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

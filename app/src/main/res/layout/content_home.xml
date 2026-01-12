@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".activities.HomeActivity"
+    tools:showIn="@layout/app_bar_home">
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_top_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_margin="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/home_cardpurple"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/quininha"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_top_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_margin="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/home_cardgreen"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/seninha"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_center_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_margin="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/home_cardgreenlight"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/bolao"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_center_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="@drawable/home_cardblue"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/find_nsu"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_bottom_left"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_margin="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/home_cardyellow"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/repetir"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+    <Button
+        android:paddingLeft="16dp"
+        android:id="@+id/card_bottom_right"
+        android:background="@drawable/home_cardpurple_light"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@drawable/ic_seninha_white"
+        android:textColor="@android:color/white"
+        android:text="@string/btn_gerar"
+        android:drawableLeft="@drawable/ic_seninha_white" />
+
+
+</LinearLayout>

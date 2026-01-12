@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00CC22</color>
+    <color name="colorPrimaryDark">#007A14</color>
+    <color name="colorAccent">#1FFF44</color>
+    <color name="colorShadow">#CABBBBBB</color>
+    <color name="colorShadow_Light">#F1F1F1</color>
+    <color name="colorWhiteLight">#fcfcfc</color>
+    <color name="colorWhiteMedium">#f4f4f4</color>
+    <color name="colorBackgroundWhite">#f0f2ea</color>
+
+    <!-- ViewLogin -->
+    <color name="colorTextHint">#3a3a3a</color>
+    <color name="colorText">#3a3a3a</color>
+    <color name="colorIcon">#FF000000</color>
+
+    <!-- ViewHome -->
+    <color name="colorBackground">#F7f7f7</color>
+    <color name="colorSeninha">#9B33B8</color>
+    <color name="colorQuininha">#83B833</color>
+    <color name="colorBolao">#3341B8    </color>
+    <color name="colorRepetir">#EE964B</color>
+    <color name="colorJb">#F95738</color>
+
+</resources>

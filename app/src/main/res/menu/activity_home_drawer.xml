@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_quininha"
+            android:icon="@drawable/ic_quininha"
+            android:title="@string/quininha" />
+        <item
+            android:id="@+id/nav_seninha"
+            android:icon="@drawable/ic_seninha"
+            android:title="@string/seninha" />
+        <item
+            android:id="@+id/nav_bolao"
+            android:icon="@drawable/ic_seninha"
+            android:title="@string/bolao" />
+        <item
+            android:id="@+id/nav_find"
+            android:icon="@drawable/ic_consultar"
+            android:title="@string/find_nsu" />
+        <item
+            android:id="@+id/nav_repeat"
+            android:icon="@drawable/ic_repeat_yellow"
+            android:title="@string/repetir" />
+
+        <item
+            android:id="@+id/nav_random"
+            android:icon="@drawable/ic_collections_purple"
+            android:title="@string/random_jogos" />
+
+    </group>
+
+    <item android:title="Utilitários">
+        <menu>
+            <item
+                android:id="@+id/nav_tabelas"
+                android:icon="@drawable/ic_cotacoes"
+                android:title="@string/tabelas" />
+            <item
+                android:id="@+id/nav_impressora"
+                android:icon="@drawable/ic_print"
+                android:title="@string/impressora" />
+            <item
+                android:id="@+id/nav_resultados"
+                android:icon="@drawable/ic_resultado"
+                android:title="@string/resultados" />
+
+            <item
+                android:id="@+id/nav_movimentacoes"
+                android:icon="@drawable/ic_account_balance_black_24dp"
+                android:title="@string/drawer_movimentacoes" />
+
+            <item
+                android:id="@+id/nav_historico"
+                android:icon="@drawable/ic_calendar"
+                android:title="@string/drawer_historico" />
+
+            <item
+                android:id="@+id/nav_sair"
+                android:icon="@drawable/ic_exit_to_app_black_24dp"
+                android:title="Sair" />
+        </menu>
+    </item>
+
+</menu>

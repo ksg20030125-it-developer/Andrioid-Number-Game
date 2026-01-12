@@ -1,0 +1,1713 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.RepetirJogosActivity">
+
+    <!-- Guideline -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_left"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_right"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_top"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.36" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_top_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.12" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_top_bottom2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.14" />
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_left_right"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.80" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_bottom_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.9" />
+
+
+    <EditText
+        android:id="@+id/edt_string_consulta"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginRight="8dp"
+        android:background="@drawable/edt_round_white"
+        android:drawableLeft="@drawable/ic_find_in_page"
+        android:drawablePadding="6dp"
+        android:hint="@string/hint_repetir"
+        android:inputType="number"
+        android:paddingLeft="12dp"
+        android:textColor="@color/colorText"
+        android:textColorHint="@color/colorTextHint"
+        app:layout_constraintBottom_toTopOf="@+id/guide_top_bottom"
+        app:layout_constraintEnd_toStartOf="@+id/guide_left_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_top" />
+
+    <Button
+        android:id="@+id/btn_consultar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/home_cardblue"
+        android:onClick="consultar"
+        android:text="@string/btn_ok"
+        android:textAllCaps="true"
+        android:textColor="@color/colorWhiteMedium"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/guide_top_bottom"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left_right"
+        app:layout_constraintTop_toTopOf="@+id/guide_top" />
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/darker_gray"
+        app:layout_constraintBottom_toTopOf="@+id/guide_top_bottom2"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_top_bottom" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_tipo"
+        android:layout_width="348dp"
+        android:layout_height="116dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/box_white"
+        app:layout_constraintBottom_toTopOf="@+id/guide_bottom"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_top_bottom2">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_left1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="8dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent=".11" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_end="16dp" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_middle_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.8" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_middle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent=".5" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.05" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guide_layout_top_bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_end="8dp" />
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            android:weightSum="3"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_middle_right"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_left"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top">
+
+
+            <Spinner
+                android:id="@+id/spinner_concurso"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+            <Spinner
+                android:id="@+id/spinner_cotacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+            <Spinner
+                android:id="@+id/spinner_teimosinha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:gravity="left" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvContador"
+            style="bold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="0dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="[ 00 ]"
+            android:textColor="@android:color/black"
+            android:textSize="@dimen/text_size_h6"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_middle"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_right"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_middle_right"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            android:weightSum="3"
+            app:layout_constraintBottom_toTopOf="@+id/guide_layout_top_bottom"
+            app:layout_constraintEnd_toStartOf="@+id/guide_layout_top_left"
+            app:layout_constraintStart_toStartOf="@+id/guide_layout_top_left1"
+            app:layout_constraintTop_toTopOf="@+id/guide_layout_top_top">
+
+
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_calendar" />
+
+            <ImageView
+                android:id="@+id/imageView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_cash" />
+
+            <ImageView
+                android:id="@+id/imageView5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                app:srcCompat="@drawable/ic_repeat" />
+        </LinearLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_pules_repetir"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/guide_bottom_bottom"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_bottom" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:id="@+id/number_pules_repetir"
+        android:background="@drawable/box_white_right"
+        app:layout_constraintBottom_toTopOf="@+id/guide_bottom_bottom"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_bottom">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_marginBottom="8dp"
+            android:orientation="vertical"
+            android:weightSum="12">
+
+            <!--1 a 5 -->
+            <LinearLayout
+                android:id="@+id/ln_quininha_1_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn01"
+                    android:textOn="@string/btn01"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir2"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn02"
+                    android:textOn="@string/btn02"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir3"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn03"
+                    android:textOn="@string/btn03"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir4"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn04"
+                    android:textOn="@string/btn04"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir5"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn05"
+                    android:textOn="@string/btn05"
+                    android:textSize="@dimen/text_size_h5" />
+
+            </LinearLayout>
+            <!--6 a 10 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir6"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn06"
+                    android:textOn="@string/btn06"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir7"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn07"
+                    android:textOn="@string/btn07"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir8"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn08"
+                    android:textOn="@string/btn08"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir9"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn09"
+                    android:textOn="@string/btn09"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir10"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn10"
+                    android:textOn="@string/btn10"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--11 a 15 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir11"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn11"
+                    android:textOn="@string/btn11"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir12"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn12"
+                    android:textOn="@string/btn12"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir13"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn13"
+                    android:textOn="@string/btn13"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir14"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn14"
+                    android:textOn="@string/btn14"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir15"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn15"
+                    android:textOn="@string/btn15"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--16 a 20 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir16"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn16"
+                    android:textOn="@string/btn16"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir17"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn17"
+                    android:textOn="@string/btn17"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir18"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn18"
+                    android:textOn="@string/btn18"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir19"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn19"
+                    android:textOn="@string/btn19"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir20"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn20"
+                    android:textOn="@string/btn20"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--21 a 15 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir21"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn21"
+                    android:textOn="@string/btn21"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir22"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn22"
+                    android:textOn="@string/btn22"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir23"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn23"
+                    android:textOn="@string/btn23"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir24"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn24"
+                    android:textOn="@string/btn24"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir25"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn25"
+                    android:textOn="@string/btn25"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--26 a 30 -->
+            <LinearLayout
+                android:id="@+id/ln11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir26"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn26"
+                    android:textOn="@string/btn26"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir27"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn27"
+                    android:textOn="@string/btn27"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir28"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn28"
+                    android:textOn="@string/btn28"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir29"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn29"
+                    android:textOn="@string/btn29"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir30"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn30"
+                    android:textOn="@string/btn30"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--31 a 35 -->
+            <LinearLayout
+                android:id="@+id/ln10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir31"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn31"
+                    android:textOn="@string/btn31"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir32"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn32"
+                    android:textOn="@string/btn32"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir33"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn33"
+                    android:textOn="@string/btn33"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir34"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn34"
+                    android:textOn="@string/btn34"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir35"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn35"
+                    android:textOn="@string/btn35"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--36 a 40 -->
+            <LinearLayout
+                android:id="@+id/ln9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir36"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn36"
+                    android:textOn="@string/btn36"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir37"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn37"
+                    android:textOn="@string/btn37"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir38"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn38"
+                    android:textOn="@string/btn38"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir39"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn39"
+                    android:textOn="@string/btn39"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir40"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn40"
+                    android:textOn="@string/btn40"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+            <!--41 a 45 -->
+            <LinearLayout
+                android:id="@+id/ln8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir41"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn41"
+                    android:textOn="@string/btn41"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir42"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn42"
+                    android:textOn="@string/btn42"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir43"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn43"
+                    android:textOn="@string/btn43"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir44"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn44"
+                    android:textOn="@string/btn44"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir45"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn45"
+                    android:textOn="@string/btn45"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--46 a 50 -->
+            <LinearLayout
+                android:id="@+id/ln7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir46"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn46"
+                    android:textOn="@string/btn46"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir47"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn47"
+                    android:textOn="@string/btn47"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir48"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn48"
+                    android:textOn="@string/btn48"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir49"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn49"
+                    android:textOn="@string/btn49"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir50"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn50"
+                    android:textOn="@string/btn50"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--51 a 55 -->
+            <LinearLayout
+                android:id="@+id/ln6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir51"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn51"
+                    android:textOn="@string/btn51"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir52"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn52"
+                    android:textOn="@string/btn52"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir53"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn53"
+                    android:textOn="@string/btn53"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir54"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn54"
+                    android:textOn="@string/btn54"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir55"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn55"
+                    android:textOn="@string/btn55"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <!--56 a 60 -->
+            <LinearLayout
+                android:id="@+id/ln5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir56"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn56"
+                    android:textOn="@string/btn56"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir57"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn57"
+                    android:textOn="@string/btn57"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir58"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn58"
+                    android:textOn="@string/btn58"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir59"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn59"
+                    android:textOn="@string/btn59"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir60"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn60"
+                    android:textOn="@string/btn60"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:id="@+id/ln1"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir61"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn61"
+                    android:textOn="@string/btn61"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir62"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn62"
+                    android:textOn="@string/btn62"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir63"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn63"
+                    android:textOn="@string/btn63"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir64"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn64"
+                    android:textOn="@string/btn64"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir65"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn65"
+                    android:textOn="@string/btn65"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:id="@+id/ln2"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir66"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn66"
+                    android:textOn="@string/btn66"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir67"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn67"
+                    android:textOn="@string/btn67"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir68"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn68"
+                    android:textOn="@string/btn68"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir69"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn69"
+                    android:textOn="@string/btn69"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir70"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn70"
+                    android:textOn="@string/btn70"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal"
+                android:id="@+id/ln3">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir71"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn71"
+                    android:textOn="@string/btn71"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir72"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn72"
+                    android:textOn="@string/btn72"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir73"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn73"
+                    android:textOn="@string/btn73"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir74"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn74"
+                    android:textOn="@string/btn74"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir75"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn75"
+                    android:textOn="@string/btn75"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:id="@+id/ln4"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                android:layout_weight="5"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir76"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn76"
+                    android:textOn="@string/btn76"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir77"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn77"
+                    android:textOn="@string/btn77"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir78"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn78"
+                    android:textOn="@string/btn78"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir79"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn79"
+                    android:textOn="@string/btn79"
+                    android:textSize="@dimen/text_size_h5" />
+
+                <ToggleButton
+                    android:id="@+id/btn_repetir80"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/toogle_blank"
+                    android:checked="false"
+                    android:onClick="selecionarNumero"
+                    android:textColor="@android:color/white"
+                    android:textOff="@string/btn80"
+                    android:textOn="@string/btn80"
+                    android:textSize="@dimen/text_size_h5" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btn_repetir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/btn_confirmar"
+        android:drawableLeft="@drawable/ic_repeat_white"
+        android:drawablePadding="4dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:text="@string/btn_repetir"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guide_right"
+        app:layout_constraintStart_toStartOf="@+id/guide_left"
+        app:layout_constraintTop_toTopOf="@+id/guide_bottom_bottom" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
