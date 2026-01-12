@@ -1,3 +1,6 @@
+Android Number Game(Jovica0125@gmail.com)
+
+
 # Sorteca App
 
 An Android lottery betting application developed for TBC Esportes, featuring multiple lottery game types including Quininha, Seninha, and Lotinha.
